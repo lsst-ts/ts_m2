@@ -26,3 +26,8 @@ scons
 ```
 
 The final line (`scons`) will run the build and installation process.
+
+## Version History
+
+The version history is maintained with the `towncrier` system.
+See [here](doc/news/README.rst) for the details.
