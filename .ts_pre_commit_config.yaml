@@ -8,3 +8,4 @@ clang-format: true
 format-xmllint: true
 ruff: true
 insert-license: true
+towncrier: true
